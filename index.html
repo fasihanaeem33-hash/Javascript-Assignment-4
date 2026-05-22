@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>JavaScript Full Practice</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      font-family:Arial, sans-serif;
+      padding:20px;
+      line-height:1.8;
+    }
+
+    h1{
+      text-align:center;
+      color:#00ffcc;
+      margin-bottom:40px;
+      font-size:40px;
+    }
+
+    h2{
+      margin-top:50px;
+      margin-bottom:20px;
+      color:#ffd166;
+      border-bottom:2px solid #334155;
+      padding-bottom:10px;
+    }
+
+    h3{
+      margin-top:25px;
+      color:#38bdf8;
+    }
+
+    .box{
+      background:#1e293b;
+      padding:15px;
+      border-radius:12px;
+      margin-top:10px;
+      overflow-x:auto;
+      border-left:5px solid #00ffcc;
+    }
+
+    pre{
+      color:#00ff88;
+      white-space:pre-wrap;
+      font-size:15px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h1>JavaScript Full Practice Questions</h1>
+
+<!-- ================= VARIABLES ================= -->
+
+<h2>1. Variables (let, const, var)</h2>
+
+<h3>Q1 - Difference</h3>
+
+<div class="box">
+<pre>
+var:
+- Re-declare ho sakta hai
+- Function scope hota hai
+
+let:
+- Re-assign ho sakta hai
+- Block scope hota hai
+
+const:
+- Re-assign nahi hota
+- Block scope hota hai
+</pre>
+</div>
+
+<h3>Q2 - userName Variable</h3>
+
+<div class="box">
+<pre>
+let userName = "Fasiha";
+
+console.log(userName);
+</pre>
+</div>
+
+<h3>Q3 - const Error</h3>
+
+<div class="box">
+<pre>
+const age = 20;
+
+age = 25;
+
+// Error:
+TypeError: Assignment to constant variable.
+</pre>
+</div>
+
+<h3>Q4 - Output Predict</h3>
+
+<div class="box">
+<pre>
+var a = 10;
+var a = 20;
+
+console.log(a);
+
+// Output:
+20
+</pre>
+</div>
+
+<h3>Q5 - Mutable</h3>
+
+<div class="box">
+<pre>
+const arr = [1,2];
+
+arr.push(3);
+
+console.log(arr);
+
+// Output:
+[1,2,3]
+</pre>
+</div>
+
+<h3>Q6 - Sentence Print</h3>
+
+<div class="box">
+<pre>
+let name = "Fasiha";
+let age = 21;
+let city = "Karachi";
+
+console.log(`My name is ${name} and I live in ${city}`);
+</pre>
+</div>
+
+<!-- ================= STRINGS ================= -->
+
+<h2>2. String Methods</h2>
+
+<h3>Q1 - Uppercase & Lowercase</h3>
+
+<div class="box">
+<pre>
+.toUpperCase()
+.toLowerCase()
+</pre>
+</div>
+
+<h3>Q2 - slice() Output</h3>
+
+<div class="box">
+<pre>
+let str = "javascript";
+
+console.log(str.slice(0,4));
+
+// Output:
+java
+</pre>
+</div>
+
+<h3>Q3 - Extract Fasiha</h3>
+
+<div class="box">
+<pre>
+let name = "Muhammad Fasiha";
+
+console.log(name.slice(9,14));
+
+// Output:
+Hasan
+</pre>
+</div>
+
+<h3>Q4 - charat vs Indexing</h3>
+
+<div class="box">
+<pre>
+str.charAt(0)
+
+str[0]
+</pre>
+</div>
+
+<h3>Q5 - Lowercase Conversion</h3>
+
+<div class="box">
+<pre>
+let user = "FAsiha";
+
+console.log(user.toLowerCase());
+
+// Output:
+fasiha
+</pre>
+</div>
+
+<h3>Q6 - split()</h3>
+
+<div class="box">
+<pre>
+let para = "My name is Fasiha";
+
+let words = para.split(" ");
+
+console.log(words);
+
+// Output:
+["My","name","is","Fasiha"]
+</pre>
+</div>
+
+<!-- ================= ARRAYS ================= -->
+
+<h2>3. Arrays</h2>
+
+<h3>Q1 - Array</h3>
+
+<div class="box">
+<pre>
+Array multiple values store karta hai.
+</pre>
+</div>
+
+<h3>Q2 - Fruits Array</h3>
+
+<div class="box">
+<pre>
+let fruits = ["Apple","Banana","Orange","Mango","Grapes"];
+</pre>
+</div>
+
+<h3>Q3 - push() & pop()</h3>
+
+<div class="box">
+<pre>
+push() => End mein value add karta hai
+
+pop() => End se value remove karta hai
+</pre>
+</div>
+
+<h3>Q4 - splice() Output</h3>
+
+<div class="box">
+<pre>
+let arr = ["a","b","c"];
+
+arr.splice(1,1,"z");
+
+console.log(arr);
+
+// Output:
+["a","z","c"]
+</pre>
+</div>
+
+<h3>Q5 - First & Last Element</h3>
+
+<div class="box">
+<pre>
+let fruits = ["Apple","Banana","Orange"];
+
+console.log(fruits[0]);
+
+console.log(fruits[fruits.length - 1]);
+</pre>
+</div>
+
+<h3>Q6 - Nested Array</h3>
+
+<div class="box">
+<pre>
+let fruits = [["apple"],["banana","orange"]];
+
+console.log(fruits[1][1]);
+
+// Output:
+orange
+</pre>
+</div>
+
+<!-- ================= ARRAY METHODS ================= -->
+
+<h2>4. Array Methods</h2>
+
+<h3>Q1 - slice vs splice</h3>
+
+<div class="box">
+<pre>
+slice():
+Original array change nahi karta
+
+splice():
+Original array change karta hai
+</pre>
+</div>
+
+<h3>Q2 - Add Ali at Index 2</h3>
+
+<div class="box">
+<pre>
+let arr = ["A","B","C"];
+
+arr.splice(2,0,"Ali");
+
+console.log(arr);
+</pre>
+</div>
+
+<h3>Q3 - Remove 2 Elements</h3>
+
+<div class="box">
+<pre>
+let arr = [1,2,3,4,5];
+
+arr.splice(1,2);
+
+console.log(arr);
+</pre>
+</div>
+
+<h3>Q4 - slice() Output</h3>
+
+<div class="box">
+<pre>
+let arr = [1,2,3,4];
+
+console.log(arr.slice(1,3));
+
+// Output:
+[2,3]
+</pre>
+</div>
+
+<h3>Q5 - shift & unshift</h3>
+
+<div class="box">
+<pre>
+shift():
+First element remove karta hai
+
+unshift():
+Start mein element add karta hai
+</pre>
+</div>
+
+<h3>Q6 - Array Copy</h3>
+
+<div class="box">
+<pre>
+let students = ["Ali","Hasan","Ahmed"];
+
+let copy = students.slice();
+
+console.log(copy);
+</pre>
+</div>
+
+<!-- ================= OBJECTS ================= -->
+
+<h2>5. Objects</h2>
+
+<h3>Q1 - Object</h3>
+
+<div class="box">
+<pre>
+Object related data ko key-value pair mein store karta hai.
+</pre>
+</div>
+
+<h3>Q2 - Student Object</h3>
+
+<div class="box">
+<pre>
+let student = {
+
+  name: "Fasiha",
+  age: 21,
+  email: "fasiha@gmail.com"
+
+};
+</pre>
+</div>
+
+<h3>Q3 - Access Property</h3>
+
+<div class="box">
+<pre>
+user.name
+
+user["name"]
+</pre>
+</div>
+
+<h3>Q4 - Output Predict</h3>
+
+<div class="box">
+<pre>
+let user = {
+
+  name : "Fasiha"
+
+}
+
+console.log(user.age);
+
+// Output:
+undefined
+</pre>
+</div>
+
+<h3>Q5 - Add New Property</h3>
+
+<div class="box">
+<pre>
+let user = {
+
+  name: "Fasiha"
+
+};
+
+user.city = "Karachi";
+
+console.log(user);
+</pre>
+</div>
+
+<h3>Q6 - Intro Print</h3>
+
+<div class="box">
+<pre>
+let user = {
+
+  name: "Fasiha",
+  age: 21
+
+};
+
+console.log(`My name is ${user.name} and my age is ${user.age}`);
+</pre>
+</div>
+
+<!-- ================= DATA TYPES ================= -->
+
+<h2>6. Data Types</h2>
+
+<h3>Q1 - Primitive Types</h3>
+
+<div class="box">
+<pre>
+String
+Number
+Boolean
+Undefined
+Null
+BigInt
+Symbol
+</pre>
+</div>
+
+<h3>Q2 - Reference Types</h3>
+
+<div class="box">
+<pre>
+Object
+Array
+Function
+</pre>
+</div>
+
+<h3>Q3 - undefined vs null</h3>
+
+<div class="box">
+<pre>
+undefined:
+Variable declare ho lekin value assign na ho
+
+null:
+Intentionally empty value
+</pre>
+</div>
+
+<h3>Q4 - Output Predict</h3>
+
+<div class="box">
+<pre>
+let a;
+
+console.log(a);
+
+// Output:
+undefined
+</pre>
+</div>
+
+<h3>Q5 - typeof</h3>
+
+<div class="box">
+<pre>
+typeof []
+// object
+
+typeof {}
+// object
+
+typeof null
+// object
+</pre>
+</div>
+
+<h3>Q6 - Boolean Toggle</h3>
+
+<div class="box">
+<pre>
+let isOnline = true;
+
+console.log(isOnline);
+
+isOnline = !isOnline;
+
+console.log(isOnline);
+</pre>
+</div>
+
+<!-- ================= CONDITIONALS ================= -->
+
+<h2>7. Conditional Statements</h2>
+
+<h3>Q1 - if else</h3>
+
+<div class="box">
+<pre>
+if else conditions check karne ke liye use hota hai.
+</pre>
+</div>
+
+<h3>Q2 - Even Odd</h3>
+
+<div class="box">
+<pre>
+let num = 4;
+
+if(num % 2 === 0){
+
+  console.log("Even");
+
+}else{
+
+  console.log("Odd");
+
+}
+</pre>
+</div>
+
+<h3>Q3 - Positive Negative Zero</h3>
+
+<div class="box">
+<pre>
+let num = 0;
+
+if(num > 0){
+
+  console.log("Positive");
+
+}else if(num < 0){
+
+  console.log("Negative");
+
+}else{
+
+  console.log("Zero");
+
+}
+</pre>
+</div>
+
+<h3>Q4 - Output Predict</h3>
+
+<div class="box">
+<pre>
+let num = 5;
+
+if(num > 2){
+
+console.log("A");
+
+}else{
+
+console.log("B");
+
+}
+
+// Output:
+A
+</pre>
+</div>
+
+<h3>Q5 - Login System</h3>
+
+<div class="box">
+<pre>
+let email = "admin@gmail.com";
+let password = "123";
+
+if(email === "admin@gmail.com" && password === "123"){
+
+  console.log("Login Success");
+
+}else{
+
+  console.log("Invalid");
+
+}
+</pre>
+</div>
+
+<h3>Q6 - Nested if Example</h3>
+
+<div class="box">
+<pre>
+ATM Card Valid
+↓
+PIN Check
+↓
+Balance Check
+</pre>
+</div>
+
+<!-- ================= SWITCH ================= -->
+
+<h2>8. Switch Statement</h2>
+
+<h3>Q1 - Switch</h3>
+
+<div class="box">
+<pre>
+Multiple exact conditions check karne ke liye.
+</pre>
+</div>
+
+<h3>Q2 - Weekday Checker</h3>
+
+<div class="box">
+<pre>
+let day = 1;
+
+switch(day){
+
+  case 1:
+    console.log("Monday");
+    break;
+
+  case 2:
+    console.log("Tuesday");
+    break;
+
+  default:
+    console.log("Invalid Day");
+
+}
+</pre>
+</div>
+
+<h3>Q3 - Browser Tabs</h3>
+
+<div class="box">
+<pre>
+let tab = "home";
+
+switch(tab){
+
+  case "home":
+    console.log("Home Page");
+    break;
+
+  case "about":
+    console.log("About Page");
+    break;
+
+  case "setting":
+    console.log("Settings Page");
+    break;
+
+}
+</pre>
+</div>
+
+<h3>Q4 - Output Predict</h3>
+
+<div class="box">
+<pre>
+let day = "Friday";
+
+switch(day){
+
+case "Friday":
+
+console.log("Holiday")
+
+break
+
+default:
+
+console.log("Working Day")
+
+}
+
+// Output:
+Holiday
+</pre>
+</div>
+
+<h3>Q5 - switch vs if else</h3>
+
+<div class="box">
+<pre>
+if else:
+Complex conditions
+
+switch:
+Multiple exact values
+</pre>
+</div>
+
+<h3>Q6 - Calculator</h3>
+
+<div class="box">
+<pre>
+let num1 = 10;
+let num2 = 5;
+let operator = "+";
+
+switch(operator){
+
+  case "+":
+    console.log(num1 + num2);
+    break;
+
+  case "-":
+    console.log(num1 - num2);
+    break;
+
+  case "*":
+    console.log(num1 * num2);
+    break;
+
+  case "/":
+    console.log(num1 / num2);
+    break;
+
+}
+</pre>
+</div>
+
+<!-- ================= LOOPS ================= -->
+
+<h2>9. Loops</h2>
+
+<h3>Q1 - Loop</h3>
+
+<div class="box">
+<pre>
+Loop repeated kaam karne ke liye use hota hai.
+</pre>
+</div>
+
+<h3>Q2 - 1 to 10</h3>
+
+<div class="box">
+<pre>
+for(let i = 1; i <= 10; i++){
+
+  console.log(i);
+
+}
+</pre>
+</div>
+
+<h3>Q3 - Even Numbers</h3>
+
+<div class="box">
+<pre>
+for(let i = 1; i <= 20; i++){
+
+  if(i % 2 === 0){
+
+    console.log(i);
+
+  }
+
+}
+</pre>
+</div>
+
+<h3>Q4 - Output Predict</h3>
+
+<div class="box">
+<pre>
+for(let i = 0; i < 3; i++){
+
+  console.log(i);
+
+}
+
+// Output:
+0
+1
+2
+</pre>
+</div>
+
+<h3>Q5 - Array Elements Print</h3>
+
+<div class="box">
+<pre>
+let fruits = ["Apple","Banana","Orange"];
+
+for(let i = 0; i < fruits.length; i++){
+
+  console.log(fruits[i]);
+
+}
+</pre>
+</div>
+
+<h3>Q6 - Nested Loop</h3>
+
+<div class="box">
+<pre>
+Loop ke andar loop.
+</pre>
+</div>
+
+<!-- ================= NESTED ARRAYS ================= -->
+
+<h2>10. Nested Arrays + Nested Loops</h2>
+
+<h3>Q1 - Nested Array</h3>
+
+<div class="box">
+<pre>
+Array ke andar array.
+</pre>
+</div>
+
+<h3>Q2 - Output Predict</h3>
+
+<div class="box">
+<pre>
+let arr = [[1,2],[3,4]]
+
+console.log(arr[1][0])
+
+// Output:
+3
+</pre>
+</div>
+
+<h3>Q3 - Print All Fruits</h3>
+
+<div class="box">
+<pre>
+let fruits = [
+
+ ["Apple","Banana"],
+ ["Orange","Mango"]
+
+];
+
+for(let i = 0; i < fruits.length; i++){
+
+  for(let j = 0; j < fruits[i].length; j++){
+
+    console.log(fruits[i][j]);
+
+  }
+
+}
+</pre>
+</div>
+
+<h3>Q4 - Multiplication Table</h3>
+
+<div class="box">
+<pre>
+for(let i = 1; i <= 10; i++){
+
+  for(let j = 1; j <= 10; j++){
+
+    console.log(`${i} x ${j} = ${i*j}`);
+
+  }
+
+}
+</pre>
+</div>
+
+<h3>Q5 - Rows & Columns</h3>
+
+<div class="box">
+<pre>
+[
+ [1,2,3],
+ [4,5,6]
+]
+
+2 Rows
+3 Columns
+</pre>
+</div>
+
+<h3>Q6 - Star Pattern</h3>
+
+<div class="box">
+<pre>
+for(let i = 1; i <= 4; i++){
+
+  let star = "";
+
+  for(let j = 1; j <= i; j++){
+
+    star += "*";
+
+  }
+
+  console.log(star);
+
+}
+
+/*
+*
+**
+***
+****
+*/
+</pre>
+</div>
+
+</body>
+</html>
